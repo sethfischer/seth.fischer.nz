@@ -41,6 +41,7 @@ EXTRA_PATH_METADATA = {
     "static/extra/CNAME": {"path": "CNAME"},
     "static/extra/googledce9df78937f634a.html": {"path": "googledce9df78937f634a.html"},
     "static/extra/humans.txt": {"path": "humans.txt"},
+    "static/extra/publickey.txt": {"path": "publickey.txt"},
     "static/extra/robots.txt": {"path": "robots.txt"},
 }
 
