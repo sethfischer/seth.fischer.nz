@@ -4,7 +4,7 @@ PELICANOPTS=
 
 BASEDIR=$(CURDIR)
 INPUTDIR=$(BASEDIR)/content
-OUTPUTDIR=$(BASEDIR)/output
+OUTPUTDIR=$(BASEDIR)/_build
 CONFFILE=$(BASEDIR)/pelicanconf.py
 PUBLISHCONF=$(BASEDIR)/publishconf.py
 
@@ -116,7 +116,7 @@ lint-prose lint-python:
 
 .PHONY: test-links-internal
 test-links-internal: clean html
-	linkchecker output/*.html
+	linkchecker _build/*.html
 
 .PHONY: test-links-prod
 test-links-prod:
